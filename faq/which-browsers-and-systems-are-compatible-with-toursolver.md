@@ -36,5 +36,5 @@ These versions are not tested and are not compatible with TourSolver:
 
 ## Related topics
 
-* [Signup Process](../getting-started/gettingstarted-signupprocess.md)
+* [Signup Process](../first-steps/gettingstarted-signupprocess.md)
 * [Which countries are covered by TourSolver?](17.-which-countries-are-covered-by-toursolver.md)

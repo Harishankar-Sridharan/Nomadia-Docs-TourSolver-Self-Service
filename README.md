@@ -7,7 +7,7 @@ No installation is needed: TourSolver runs in your browser and is hosted on Micr
 ## Before you begin
 
 * Use a supported browser. See [Which Browsers and Systems Are Compatible with TourSolver?](faq/which-browsers-and-systems-are-compatible-with-toursolver.md).
-* Have a TourSolver account. To try the platform, create a trial account. See [Signup Process](getting-started/gettingstarted-signupprocess.md).
+* Have a TourSolver account. To try the platform, create a trial account. See [Signup Process](first-steps/gettingstarted-signupprocess.md).
 * Prepare the list of your visits, for example as an Excel file.
 
 ## Feature overview
@@ -42,7 +42,7 @@ No installation is needed: TourSolver runs in your browser and is hosted on Micr
 
 | Section | What you will find |
 | ------- | ------------------ |
-| [Getting-Started](getting-started/README.md) | Create your TourSolver account and learn what you can do with the platform. |
+| [Getting-Started](first-steps/README.md) | Create your TourSolver account and learn what you can do with the platform. |
 
 ### Administrator guide
 
@@ -76,7 +76,7 @@ No installation is needed: TourSolver runs in your browser and is hosted on Micr
 
 | I want to... | Go to |
 | ------------ | ----- |
-| Create my account | [Signup Process](getting-started/gettingstarted-signupprocess.md) |
+| Create my account | [Signup Process](first-steps/gettingstarted-signupprocess.md) |
 | Import my deliveries | [Import of Deliveries](importanddatasetup/importanddatasetup-importofdeliveries.md) |
 | Fix addresses that aren't found on the map | [Fix Addresses That Are Not Geocoded](importanddatasetup/fix-addresses-that-are-not-geocoded.md) |
 | Create a depot | [Create a Depot](importanddatasetup/importanddatasetup-createadepot.md) |
@@ -98,7 +98,7 @@ No installation is needed: TourSolver runs in your browser and is hosted on Micr
 
 ## Related topics
 
-* [Getting-Started](getting-started/README.md)
+* [Getting-Started](first-steps/README.md)
 * [Import of Deliveries](importanddatasetup/importanddatasetup-importofdeliveries.md)
 * [Optimize your Deliveries](operationsandroutemanagement/operationsandroutemanagement-optimizeyourdeliveries.md)
 * [FAQ](faq/README.md)

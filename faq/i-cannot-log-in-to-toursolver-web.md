@@ -17,7 +17,7 @@ Solve the most common sign-in problems yourself, and find out what to send to su
 
 ## Check the sign-in address
 
-1. Open [https://app.geoconcept.com/ToursolverCloud/ts/trsolver/home](https://app.geoconcept.com/ToursolverCloud/ts/trsolver/home). For the complete sign-in procedure, see [Log in to TourSolver](../getting-started/log-in-to-toursolver.md).
+1. Open [https://app.geoconcept.com/ToursolverCloud/ts/trsolver/home](https://app.geoconcept.com/ToursolverCloud/ts/trsolver/home). For the complete sign-in procedure, see [Log in to TourSolver](../first-steps/log-in-to-toursolver.md).
 2. Save this address in your browser favorites.
 3. Do not use old bookmarks or links copied from old emails, because they can point to an outdated page.
 
@@ -25,7 +25,7 @@ Solve the most common sign-in problems yourself, and find out what to send to su
 
 ## Reset a forgotten password
 
-If you have forgotten your password, click **Forgot your password?** on the sign-in page. For the complete procedure, see [Reset a forgotten password](../getting-started/log-in-to-toursolver.md#reset-a-forgotten-password).
+If you have forgotten your password, click **Forgot your password?** on the sign-in page. For the complete procedure, see [Reset a forgotten password](../first-steps/log-in-to-toursolver.md#reset-a-forgotten-password).
 
 If you do not receive the validation code:
 
@@ -89,7 +89,7 @@ If you are logged in but TourSolver does not behave as expected, for example men
 
 ## Related topics
 
-* [Log in to TourSolver](../getting-started/log-in-to-toursolver.md)
-* [Signup Process](../getting-started/gettingstarted-signupprocess.md)
+* [Log in to TourSolver](../first-steps/log-in-to-toursolver.md)
+* [Signup Process](../first-steps/gettingstarted-signupprocess.md)
 * [Which Browsers and Systems Are Compatible with TourSolver?](which-browsers-and-systems-are-compatible-with-toursolver.md)
 * [How to modify my subscription](16.-how-to-modify-my-subscription.md)

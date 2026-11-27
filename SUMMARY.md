@@ -4,9 +4,9 @@
 
 ## Getting started
 
-* [Getting-Started](getting-started/README.md)
-  * [Signup Process](getting-started/gettingstarted-signupprocess.md)
-  * [Log in to TourSolver](getting-started/log-in-to-toursolver.md)
+* [Getting-Started](first-steps/README.md)
+  * [Signup Process](first-steps/gettingstarted-signupprocess.md)
+  * [Log in to TourSolver](first-steps/log-in-to-toursolver.md)
 
 ## Administrator guide
 

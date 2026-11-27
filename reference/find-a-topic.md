@@ -70,7 +70,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
 | [General Configuration](../customer-communication/general-configuration.md) | Customer Communication | Enable, disable, and customize the outgoing email and SMS services that send messages to your customers. |
-| [Getting-Started](../getting-started/README.md) | Getting-Started | Create your TourSolver account and learn what you can do with the platform. |
+| [Getting-Started](../first-steps/README.md) | Getting-Started | Create your TourSolver account and learn what you can do with the platform. |
 
 ## H
 
@@ -105,7 +105,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | ----- | ------- | -------------------- |
 | [Lock and unlock deliveries](../simulation/simulation-deliveries-lock-unlock.md) | Simulation | This page explains how to lock deliveries to keep them as they are, and how to unlock them again. |
 | [Lock and unlock routes](../simulation/simulation-routes-lock-unlock.md) | Simulation | This page explains how to lock routes to keep them as they are, and how to unlock them again. |
-| [Log in to TourSolver](../getting-started/log-in-to-toursolver.md) | Getting-Started | Log in to TourSolver, reset a forgotten password, and log out at the end of your session. |
+| [Log in to TourSolver](../first-steps/log-in-to-toursolver.md) | Getting-Started | Log in to TourSolver, reset a forgotten password, and log out at the end of your session. |
 
 ## M
 
@@ -153,7 +153,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
 | [Share a Tour with the Mobile App](../operationsandroutemanagement/operationsandroutemanagement-shareatourwiththemobileapp.md) | Operations and Route Management | Export a planned route to the mobile application of your field team, so that mobile users receive a notification with the shared tour and its deliveries. |
-| [Signup Process](../getting-started/gettingstarted-signupprocess.md) | Getting-Started | Create your TourSolver account: verify your email, set your profile, complete the onboarding page, and log in for the first time. |
+| [Signup Process](../first-steps/gettingstarted-signupprocess.md) | Getting-Started | Create your TourSolver account: verify your email, set your profile, complete the onboarding page, and log in for the first time. |
 | [Simulation](../simulation/simulation.md) | Simulation | The Simulation module shows the result of a route optimization so that you can review and adjust the routes before your deliverers use them. |
 
 ## T

@@ -32,7 +32,7 @@ Your licence is active again, and you can use the TourSolver desktop version.
 The maintenance of the TourSolver legacy version has ended. To keep receiving updates and support, move to TourSolver Cloud:
 
 1. Contact your account manager to get a TourSolver Cloud subscription.
-2. Log in to TourSolver Cloud. See [Log in to TourSolver](../getting-started/log-in-to-toursolver.md).
+2. Log in to TourSolver Cloud. See [Log in to TourSolver](../first-steps/log-in-to-toursolver.md).
 
 ## Tips
 
@@ -46,5 +46,5 @@ The maintenance of the TourSolver legacy version has ended. To keep receiving up
 
 ## Related topics
 
-* [Log in to TourSolver](../getting-started/log-in-to-toursolver.md)
+* [Log in to TourSolver](../first-steps/log-in-to-toursolver.md)
 * [How to modify my subscription](16.-how-to-modify-my-subscription.md)

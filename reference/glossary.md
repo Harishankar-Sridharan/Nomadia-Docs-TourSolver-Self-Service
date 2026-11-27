@@ -36,7 +36,7 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 | **Sectorization** | The assignment of territories to resources, so that each one works in its own area. See [Assign Territories (Sectorization)](../operationsandroutemanagement/assign-territories-sectorization.md). |
 | **Simulation** | The result of an optimization, which you review and adjust before using the routes. See [Simulation](../simulation/simulation.md). |
 | **Time slot** | The period of the day during which a visit can take place. See [How can I prioritize certain time slots?](../faq/14.-how-can-i-prioritize-certain-time-slots.md). |
-| **Trial account** | A free account to test TourSolver with a limited number of drivers, optimizations and deliveries. See [Signup Process](../getting-started/gettingstarted-signupprocess.md). |
+| **Trial account** | A free account to test TourSolver with a limited number of drivers, optimizations and deliveries. See [Signup Process](../first-steps/gettingstarted-signupprocess.md). |
 | **Unplanned visit** | A delivery that the optimization couldn't place in any route. See [Diagnose Unplanned Visits and Inconsistent Routes](../operationsandroutemanagement/diagnose-unplanned-visits-and-inconsistent-routes.md) and [Why are no visits planned after the optimization?](../faq/why-are-no-visits-planned-after-the-optimization.md). |
 | **Variable speeds** | Speeds that change with the time of day, to reflect traffic. See [Configure Variable Speeds](../resource-and-vehicle-management/configure-variable-speeds.md). |
 | **Waiting time** | Time when a resource waits at a visit before its time slot opens. See [Why do I have waiting time in my route plan?](../faq/13.-why-do-i-have-waiting-time-in-my-route-plan.md). |

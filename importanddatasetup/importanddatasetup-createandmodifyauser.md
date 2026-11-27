@@ -195,7 +195,7 @@ If you cannot find the user, the email address may be used in another TourSolver
 
 ## Related topics
 
-* [Signup Process](../getting-started/gettingstarted-signupprocess.md)
-* [Log in to TourSolver](../getting-started/log-in-to-toursolver.md)
+* [Signup Process](../first-steps/gettingstarted-signupprocess.md)
+* [Log in to TourSolver](../first-steps/log-in-to-toursolver.md)
 * [Create a Depot](importanddatasetup-createadepot.md)
 * [Creating a Resource](../resource-and-vehicle-management/creating-a-resource.md)
