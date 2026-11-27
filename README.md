@@ -1,26 +1,94 @@
-# Getting-Started
+# Introduction
 
-Create your TourSolver account and learn what you can do with the platform.
+**TourSolver** is a cloud-based route optimization solution. You import the visits of your field teams, such as deliveries, pickups or technical interventions, and TourSolver builds the best routes for your resources, while respecting their working hours, vehicle capacities, customer time slots and the other constraints of your business. You then adjust the routes, share them with the TourSolver Mobile app, and keep your customers informed by SMS and email.
+
+No installation is needed: TourSolver runs in your browser and is hosted on Microsoft Azure.
 
 ## Before you begin
 
 * Use a supported browser. See [Which Browsers and Systems Are Compatible with TourSolver?](faq/which-browsers-and-systems-are-compatible-with-toursolver.md).
-* Have a valid email address to sign up. No installation is needed, because TourSolver is a fully cloud-based solution hosted on Microsoft Azure.
+* Have a TourSolver account. To try the platform, create a trial account. See [Signup Process](getting-started/gettingstarted-signupprocess.md).
+* Prepare the list of your visits, for example as an Excel file.
 
 ## Feature overview
 
-* **Trial account**: Lets you test the platform immediately, with up to 5 drivers, up to 5 route optimizations per day, and up to 250 deliveries per optimization.
-* **Import and Data setup**: Create depots and users, import your deliveries, and modify their addresses.
-* **Resource and Vehicle Management**: Create and modify resources, and rename vehicle quantities.
-* **Operations and Route Management**: Optimize your deliveries, export your routes, share a tour with the mobile app, and geolocate your delivery people.
-* **Simulation**: Manage deliveries and routes, view the map, and analyze the results.
-* **Customer Communication**: Configure the messages that you send to your customers.
-* **FAQ**: Answers to frequently asked questions.
+* **Data setup**: Depots, users, agencies, deliveries, addresses and forbidden transit areas.
+* **Resources and vehicles**: Drivers or technicians, their vehicles, quantities, constraints and variable speeds.
+* **Optimization and routes**: Optimize, evaluate, edit, export and share your routes, plan over several weeks and assign territories.
+* **Simulation**: Review the result of an optimization on the map and in lists, and adjust deliveries and routes.
+* **Customer communication**: Notify your customers of upcoming arrivals, next visits, the end of a visit or a cancellation.
 
-## Features
+## In the web application
 
-* [Signup Process](getting-started/gettingstarted-signupprocess.md)
-* [Log in to TourSolver](getting-started/log-in-to-toursolver.md)
+* Planners import the visits, configure the resources and run the optimization.
+* They review the simulation, adjust the routes, and share them with the mobile app or export them.
+
+## In the mobile app
+
+* Drivers and technicians receive their routes in the TourSolver Mobile app and carry out the visits.
+* Their progress and positions are sent back to the web application in real time.
+
+## Who this guide is for
+
+| Reader | What you will find | Start here |
+| ------ | ------------------ | ---------- |
+| **Planners and dispatchers** | How to import visits, optimize and adjust routes, share them with the mobile app, and notify customers. | [Operations guide](#operations-guide) |
+| **Administrators** | How to set up depots, users, agencies, resources and vehicles. | [Administrator guide](#administrator-guide) |
+| **Everyone** | Answers to frequent questions about data, limits, imports, optimizations and exports. | [Help and FAQ](#help-and-faq) |
+
+## Guide contents
+
+### Getting started
+
+| Section | What you will find |
+| ------- | ------------------ |
+| [Getting-Started](getting-started/README.md) | Create your TourSolver account and learn what you can do with the platform. |
+
+### Administrator guide
+
+| Section | What you will find |
+| ------- | ------------------ |
+| [Import and Data setup](importanddatasetup/README.md) | Use the pages in this section to set up your depots and users and to import your deliveries into TourSolver. |
+| [Resource and Vehicle Management](resource-and-vehicle-management/README.md) | Use the pages in this section to create and manage the resources and the vehicles that deliver your routes. |
+
+### Operations guide
+
+| Section | What you will find |
+| ------- | ------------------ |
+| [Operations and Route Management](operationsandroutemanagement/README.md) | Use the pages in this section to optimize your deliveries, share your routes, and follow your delivery people. |
+| [Simulation](simulation/simulation.md) | The Simulation module shows the result of a route optimization so that you can review and adjust the routes before your deliverers use them. |
+| [Customer Communication](customercommunication/README.md) | Use the pages in this section to configure the emails and the SMS messages that you send to your customers. |
+
+### Help and FAQ
+
+| Section | What you will find |
+| ------- | ------------------ |
+| [FAQ](faq/README.md) | Find quick answers to frequently asked questions about TourSolver. |
+
+### Reference
+
+| Page | What you will find |
+| ---- | ------------------ |
+| [Find a Topic (A–Z)](reference/find-a-topic.md) | Every topic of the guide in alphabetical order. |
+| [Glossary](reference/glossary.md) | The meaning of the words used in this guide. |
+
+## I want to...
+
+| I want to... | Go to |
+| ------------ | ----- |
+| Create my account | [Signup Process](getting-started/gettingstarted-signupprocess.md) |
+| Import my deliveries | [Import of Deliveries](importanddatasetup/importanddatasetup-importofdeliveries.md) |
+| Fix addresses that aren't found on the map | [Fix Addresses That Are Not Geocoded](importanddatasetup/fix-addresses-that-are-not-geocoded.md) |
+| Create a depot | [Create a Depot](importanddatasetup/importanddatasetup-createadepot.md) |
+| Create a resource | [Creating a Resource](resource-and-vehicle-management/creating-a-resource.md) |
+| Optimize my deliveries | [Optimize your Deliveries](operationsandroutemanagement/operationsandroutemanagement-optimizeyourdeliveries.md) |
+| Change routes by hand | [Edit Routes Manually: Reorder, Lock, and Undo](operationsandroutemanagement/edit-routes-manually-reorder-lock-and-undo.md) |
+| Understand why visits aren't planned | [Diagnose Unplanned Visits and Inconsistent Routes](operationsandroutemanagement/diagnose-unplanned-visits-and-inconsistent-routes.md) and [Why are no visits planned after the optimization?](faq/why-are-no-visits-planned-after-the-optimization.md) |
+| Send routes to my drivers' phones | [Share a Tour with the Mobile App](operationsandroutemanagement/operationsandroutemanagement-shareatourwiththemobileapp.md) |
+| Export my routes | [Export my Routes](operationsandroutemanagement/operationsandroutemanagement-exportmyroutes.md) |
+| Notify my customers | [Customer Communication](customercommunication/README.md) |
+| Find a topic by name | [Find a Topic (A–Z)](reference/find-a-topic.md) |
+| Understand a word | [Glossary](reference/glossary.md) |
 
 ## Tips
 
@@ -30,9 +98,10 @@ Create your TourSolver account and learn what you can do with the platform.
 
 ## Related topics
 
-* [Import and Data setup](importanddatasetup/README.md)
-* [Resource and Vehicle Management](resource-and-vehicle-management/README.md)
-* [Operations and Route Management](operationsandroutemanagement/README.md)
-* [Simulation](simulation/simulation.md)
-* [Customer Communication](customercommunication/README.md)
+* [Getting-Started](getting-started/README.md)
+* [Import of Deliveries](importanddatasetup/importanddatasetup-importofdeliveries.md)
+* [Optimize your Deliveries](operationsandroutemanagement/operationsandroutemanagement-optimizeyourdeliveries.md)
 * [FAQ](faq/README.md)
+* [Find a Topic (A–Z)](reference/find-a-topic.md)
+* [Glossary](reference/glossary.md)
+* [TourSolver Mobile guide](https://nomadia-docs.gitbook.io/products/toursolver-mobile)

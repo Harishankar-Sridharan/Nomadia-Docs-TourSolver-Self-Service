@@ -1,8 +1,15 @@
 ﻿# Table of contents
 
-* [Getting-Started](README.md)
+* [Introduction](README.md)
+
+## Getting started
+
+* [Getting-Started](getting-started/README.md)
   * [Signup Process](getting-started/gettingstarted-signupprocess.md)
   * [Log in to TourSolver](getting-started/log-in-to-toursolver.md)
+
+## Administrator guide
+
 * [Import and Data setup](importanddatasetup/README.md)
   * [Create a Depot](importanddatasetup/importanddatasetup-createadepot.md)
   * [Create and Modify a User](importanddatasetup/importanddatasetup-createandmodifyauser.md)
@@ -16,6 +23,9 @@
   * [Modifying a Resource and Associated Constraints](resource-and-vehicle-management/modifying-a-resource-and-associated-constraints.md)
   * [Rename a Quantity of a Vehicle](resource-and-vehicle-management/rename-a-quantity-of-a-vehicle.md)
   * [Configure Variable Speeds](resource-and-vehicle-management/configure-variable-speeds.md)
+
+## Operations guide
+
 * [Operations and Route Management](operationsandroutemanagement/README.md)
   * [How do I Geolocate my Delivery People](operationsandroutemanagement/how-do-i-geolocate-my-delivery-people.md)
   * [Export my Routes](operationsandroutemanagement/operationsandroutemanagement-exportmyroutes.md)
@@ -68,6 +78,9 @@
   * [Next Visits](customer-communication/next-visits.md)
   * [End of Visit](customer-communication/end-of-visit.md)
   * [Visit Cancellation](customer-communication/visit-cancellation.md)
+
+## Help and FAQ
+
 * [FAQ](faq/README.md)
   * [Where is my data hosted?](faq/where-is-my-data-hosted.md)
   * [How secure and confidential is my data?](faq/how-secure-and-confidential-is-my-data.md)
@@ -102,3 +115,8 @@
   * [Why does my export to WEBFLEET, Google Calendar, or Google Sheets fail?](faq/why-does-my-export-to-webfleet-google-calendar-or-google-sheets-fail.md)
   * [Why is my PDF document missing its logo or empty?](faq/why-is-my-pdf-document-missing-its-logo-or-empty.md)
   * [Why are my customer SMS or emails not sent?](faq/why-are-my-customer-sms-or-emails-not-sent.md)
+
+## Reference
+
+* [Find a Topic (A–Z)](reference/find-a-topic.md)
+* [Glossary](reference/glossary.md)

@@ -51,5 +51,5 @@ The FAQ covers these areas:
 
 ## Related topics
 
-* [Getting-Started](../README.md)
+* [Getting-Started](../getting-started/README.md)
 * [Customer Communication](../customercommunication/README.md)
