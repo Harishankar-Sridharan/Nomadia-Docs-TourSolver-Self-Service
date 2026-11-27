@@ -38,7 +38,7 @@ No installation is needed: TourSolver runs in your browser and is hosted on Micr
 
 ## Guide contents
 
-### Getting started
+### Get started
 
 | Section | What you will find |
 | ------- | ------------------ |

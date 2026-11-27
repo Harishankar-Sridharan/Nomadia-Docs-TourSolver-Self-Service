@@ -2,7 +2,7 @@
 
 * [Introduction](README.md)
 
-## Getting started
+## Get started
 
 * [Getting-Started](first-steps/README.md)
   * [Signup Process](first-steps/gettingstarted-signupprocess.md)
