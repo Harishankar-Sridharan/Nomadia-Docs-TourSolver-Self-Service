@@ -93,6 +93,8 @@ After you create your profile, you reach the Onboarding page automatically.
 
 Your TourSolver account is ready. The trial account lets you explore the platform with up to 5 drivers, up to 5 route optimizations per day, and up to 250 deliveries per optimization.
 
+<figure><img src="../.gitbook/assets/SignupProcess_TrialHome_001.jpg" alt="The TourSolver home page with the Trial information panel"><figcaption></figcaption></figure>
+
 ## Use the sample data and the automatic resources
 
 During onboarding, TourSolver automatically creates **five resources (vehicles)** based on the address that you provided during setup.
