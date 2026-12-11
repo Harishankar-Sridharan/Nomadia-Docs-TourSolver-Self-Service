@@ -13,6 +13,7 @@ Create, import, and export the depots (warehouses, service centers, or hubs) tha
 * **Planning section**: Sets the opening days, the opening time, and the start and end times of the depot.
 * **Quantity section**: Sets the initial quantity and the available space.
 * **Import and Export**: Manages several depots at once.
+* **Max consecutive depots**: The number of depots that a resource can visit one after the other in the same tour, set in **Configuration** > **Vehicles & optimization** > **Calculation options**. For reference, see the [Max Consecutive Depots](https://nomadia-docs.gitbook.io/products/solver-constraints/my-depots/max-consecutive-depots) constraint.
 
 ### Depot details
 
@@ -88,9 +89,6 @@ Use the import and export functions to manage several depots at once.
 **Use the export as a template**: Export your depots first to get a template with the correct format. Then use it to import new depots in bulk.
 {% endhint %}
 
-{% hint style="info" %}
-**Several depots in the same tour**: If your vehicles load or unload at different depots one after the other, set **Max consecutive depots** in **Configuration** > **Vehicles & optimization** > **Calculation options**. See the [Max Consecutive Depots](https://nomadia-docs.gitbook.io/products/solver-constraints/my-depots/max-consecutive-depots) constraint.
-{% endhint %}
 
 ## Related topics
 
