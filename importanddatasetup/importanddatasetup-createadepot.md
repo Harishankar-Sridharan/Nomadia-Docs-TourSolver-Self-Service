@@ -88,7 +88,12 @@ Use the import and export functions to manage several depots at once.
 **Use the export as a template**: Export your depots first to get a template with the correct format. Then use it to import new depots in bulk.
 {% endhint %}
 
+{% hint style="info" %}
+**Several depots in the same tour**: If your vehicles load or unload at different depots one after the other, set **Max consecutive depots** in **Configuration** > **Vehicles & optimization** > **Calculation options**. See the [Max Consecutive Depots](https://nomadia-docs.gitbook.io/products/solver-constraints/my-depots/max-consecutive-depots) constraint.
+{% endhint %}
+
 ## Related topics
 
 * [Creating a Resource](../resource-and-vehicle-management/creating-a-resource.md)
 * [Import of Deliveries](importanddatasetup-importofdeliveries.md)
+* [Max Consecutive Depots (Constraints)](https://nomadia-docs.gitbook.io/products/solver-constraints/my-depots/max-consecutive-depots)
