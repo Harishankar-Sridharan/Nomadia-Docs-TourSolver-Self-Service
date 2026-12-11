@@ -155,6 +155,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | [Share a Tour with the Mobile App](../operationsandroutemanagement/operationsandroutemanagement-shareatourwiththemobileapp.md) | Operations and Route Management | Export a planned route to the mobile application of your field team, so that mobile users receive a notification with the shared tour and its deliveries. |
 | [Signup Process](../first-steps/gettingstarted-signupprocess.md) | Getting-Started | Create your TourSolver account: verify your email, set your profile, complete the onboarding page, and log in for the first time. |
 | [Simulation](../simulation/simulation.md) | Simulation | The Simulation module shows the result of a route optimization so that you can review and adjust the routes before your deliverers use them. |
+| [Start Routes from a Forward Depot](../operationsandroutemanagement/start-routes-from-a-forward-depot.md) | Operations and Route Management | Create a forward depot near the delivery area and start the routes of your resources from it. |
 
 ## T
 

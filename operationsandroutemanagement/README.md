@@ -30,6 +30,7 @@ Use the pages in this section to optimize your deliveries, share your routes, an
 * [Evaluate your Existing Routes](evaluate-your-existing-routes.md)
 * [Diagnose Unplanned Visits and Inconsistent Routes](diagnose-unplanned-visits-and-inconsistent-routes.md)
 * [Plan Reloads, Multi-Depot and Overnight Routes](plan-reloads-multi-depot-and-overnight-routes.md)
+* [Start Routes from a Forward Depot](start-routes-from-a-forward-depot.md)
 * [Optimize over Several Weeks with Frequencies](optimize-over-several-weeks-with-frequencies.md)
 * [Edit Routes Manually: Reorder, Lock, and Undo](edit-routes-manually-reorder-lock-and-undo.md)
 * [Assign Territories (Sectorization)](assign-territories-sectorization.md)

@@ -1,6 +1,6 @@
 # Configure Variable Speeds
 
-Make the travel times of your routes more realistic by applying different speeds according to the time of day, for example slower speeds during rush hours or in city traffic jams.
+Make the travel times of your routes more realistic by applying different speeds according to the time of day, for example slower speeds during rush hours or in city traffic jams. This is also called **hourly congestion**: each route is timed for the hour when it runs, because a road at 8 AM is not driven at the same speed as the same road at midnight.
 
 ## Before you begin
 

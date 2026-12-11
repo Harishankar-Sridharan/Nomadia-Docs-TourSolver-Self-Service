@@ -80,6 +80,7 @@ No installation is needed: TourSolver runs in your browser and is hosted on Micr
 | Import my deliveries | [Import of Deliveries](importanddatasetup/importanddatasetup-importofdeliveries.md) |
 | Fix addresses that aren't found on the map | [Fix Addresses That Are Not Geocoded](importanddatasetup/fix-addresses-that-are-not-geocoded.md) |
 | Create a depot | [Create a Depot](importanddatasetup/importanddatasetup-createadepot.md) |
+| Start routes from a forward depot close to the delivery area | [Start Routes from a Forward Depot](operationsandroutemanagement/start-routes-from-a-forward-depot.md) |
 | Create a resource | [Creating a Resource](resource-and-vehicle-management/creating-a-resource.md) |
 | Optimize my deliveries | [Optimize your Deliveries](operationsandroutemanagement/operationsandroutemanagement-optimizeyourdeliveries.md) |
 | Change routes by hand | [Edit Routes Manually: Reorder, Lock, and Undo](operationsandroutemanagement/edit-routes-manually-reorder-lock-and-undo.md) |
