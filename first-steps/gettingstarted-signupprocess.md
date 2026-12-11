@@ -18,7 +18,7 @@ Create your TourSolver account: verify your email, set your profile, complete th
 * **Set your profile details**: Sets your name, country, and password.
 * **Complete the onboarding page**: Enters your company name, departure address, and activity.
 * **Sample data and automatic resources**: Creates five resources (vehicles) and lets you download sample deliveries.
-* **Trial account**: Lets you test the platform immediately, with up to 5 drivers, up to 5 route optimizations per day, and up to 250 deliveries per optimization.
+* **Trial account**: Lets you test the platform immediately for 14 days, with up to 5 resources (drivers), up to 5 resource optimizations per day, and up to 250 deliveries per optimization.
 
 ## Verify your email address
 
@@ -91,7 +91,11 @@ After you create your profile, you reach the Onboarding page automatically.
 
 ### Result
 
-Your TourSolver account is ready. The trial account lets you explore the platform with up to 5 drivers, up to 5 route optimizations per day, and up to 250 deliveries per optimization.
+Your TourSolver account is ready, and the home page opens. The **Trial information** panel shows that you can explore the platform for 14 days, with these limits:
+
+1. **Number of resources**: up to 5 resources (drivers).
+2. **Resource optimizations per day**: up to 5 route optimizations per day.
+3. **Number of deliveries**: up to 250 deliveries per optimization.
 
 <figure><img src="../.gitbook/assets/SignupProcess_TrialHome_001.jpg" alt="The TourSolver home page with the Trial information panel"><figcaption></figcaption></figure>
 
