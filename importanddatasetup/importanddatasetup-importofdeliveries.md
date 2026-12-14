@@ -26,6 +26,7 @@ The sample file shows the expected format and makes your file ready for import i
 
 1. Click **Download**.
 2. The Excel file that contains sample data is downloaded.
+3. Note that the downloaded data uses the localized agency address that you provided during the onboarding process.
 
 <figure><img src="../.gitbook/assets/image (6) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
@@ -51,7 +52,7 @@ To reset or adjust a field mapping, for example **Customer ID** and **Name**:
 
 <figure><img src="../.gitbook/assets/ImportandDataSetup-ImportofDeliveries_timestamp_1_to_58%E2%80%932_to_00.gif" alt=""><figcaption></figcaption></figure>
 
-6. Click **show all** to view all the possible field options.
+6. Click **show all** to view all the possible field options. To find a constraint easily, use the search field: it autocompletes as you type.
 
 <figure><img src="../.gitbook/assets/image (10) (1).png" alt=""><figcaption></figcaption></figure>
 
@@ -104,6 +105,7 @@ On the map view, the colors tell you whether your addresses were located (geocod
 
 <figure><img src="../.gitbook/assets/image%20(31).png" alt=""><figcaption></figcaption></figure>
 
+* **Red** indicates that the location was geocoded only at the city or postal code level.
 * **Gray** indicates that the location was not geocoded.
 
 <figure><img src="../.gitbook/assets/image (20).png" alt=""><figcaption></figcaption></figure>

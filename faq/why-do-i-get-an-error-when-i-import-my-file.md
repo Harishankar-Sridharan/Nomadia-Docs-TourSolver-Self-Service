@@ -42,10 +42,8 @@ Most import errors come from a value that does not match the format of its field
 
 ## Prepare the file
 
-* **Keep one sheet per file**: Put all your deliveries in one sheet, and remove the other sheets.
 * **Remove the unused columns**: Delete the empty or unused columns that are mapped to a constraint, for example the evaluation fields when you do not use the evaluation mode.
 * **Use a dot for decimals**: Write **2.5**, not **2,5**.
-* **Avoid apostrophes in resource names**: An apostrophe in a resource name can block the import.
 * **Check the dates**: If all the dates are shifted by about four years, your Excel file uses the 1904 date system. In Excel, clear the **Use 1904 date system** option, and then check the dates again.
 
 ## Fill in the Compatibility with the resources column
