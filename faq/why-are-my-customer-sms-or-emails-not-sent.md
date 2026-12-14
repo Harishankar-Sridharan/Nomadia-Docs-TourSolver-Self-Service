@@ -12,7 +12,7 @@ Find out why your customers do not receive the SMS or the emails of TourSolver, 
 * **Customers outgoing SMS service** and **Customers outgoing emails service**: Turn on the sending of all the messages.
 * **Outgoing SMS** and **Outgoing emails** of each message: Turn on the sending of one message, for example **Time window to communicate** or **Upcoming arrival**.
 * **Mobile phone**: The import field that contains the phone number of the customer.
-* **SMS consumed**: The number of SMS sent compared to your SMS quota.
+* **SMS consumed**: The number of SMS sent compared to your SMS quota. You find it in **My subscription**.
 * **Sent SMS list** and **Sent email list**: The messages sent, with their status.
 
 ## Check that the messages are turned on
@@ -38,8 +38,15 @@ Find out why your customers do not receive the SMS or the emails of TourSolver, 
 
 ## Check the SMS quota
 
-1. Click **Sent SMS list**.
-2. Check **SMS consumed**, for example **0 / 50**.
+You check the SMS quota in **My subscription**, not in the **Sent SMS list**.
+
+1. Click the **user icon** at the top right of TourSolver.
+2. Click **My subscription**.
+3. Check **SMS consumed**, for example **0 / 50**. The first number is the SMS that you sent, and the second number is your SMS quota.
+
+<figure><img src="../.gitbook/assets/ts-sms-quota-my-subscription.png" alt="My subscription window with the SMS consumed counter, 0 out of 50"><figcaption></figcaption></figure>
+
+4. Click **Close**.
 
 When more than 95% of your quota is used, TourSolver shows "More than 95% of your SMS quota has been used. It will be reset on the {DATE}." When the quota is reached, TourSolver shows "The limit of your SMS quota has been reached, no SMS was sent." To increase your quota, see [How do I increase the number of resources, licences, or the SMS quota?](how-do-i-increase-the-number-of-resources-licences-or-the-sms-quota.md).
 

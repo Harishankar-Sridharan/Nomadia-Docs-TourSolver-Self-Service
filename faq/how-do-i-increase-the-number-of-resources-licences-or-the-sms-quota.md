@@ -8,7 +8,7 @@ Check how many resources your subscription allows, share them between your agenc
 
 ## Feature overview
 
-* **My subscription**: Shows your version, the number of used deliverers out of the number that your subscription allows, and the expiration date.
+* **My subscription**: Shows your version, the number of used deliverers out of the number that your subscription allows, the SMS consumed out of your SMS quota, and the expiration date.
 * **Max number of resources**: The number of resources that each agency can use. The total of all the agencies cannot exceed your subscription.
 * **Account manager and Sales Admin**: The only contacts who can add resources, licences, or SMS to your subscription. Support cannot add them.
 
@@ -16,7 +16,7 @@ Check how many resources your subscription allows, share them between your agenc
 
 1. Click the **user icon** at the top right of TourSolver.
 2. Click **My subscription**.
-3. Check the **Used deliverers** counter, for example **11 / 150**, and the **Expiration date**.
+3. Check the **Used deliverers** counter, for example **11 / 150**, the **SMS consumed** counter (the SMS quota), for example **0 / 50**, and the **Expiration date**.
 
 <figure><img src="../.gitbook/assets/Resources_MySubscription_001.jpg" alt=""><figcaption></figcaption></figure>
 
