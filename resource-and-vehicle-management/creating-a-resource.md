@@ -5,22 +5,34 @@ Define a resource, such as a deliverer, with their departure location, vehicle, 
 ## Before you begin
 
 * Sign in to **TourSolver**.
-* Open the **Resource** page.
+* Go to **My deliverers**.
 
 ## Feature overview
 
 Creating a resource involves filling out several tabs that define how the deliverer operates, travels, and when they are available.
 
+* **Team**: Groups the resources of an agency. Each resource is created inside a team, so you create the team first.
 * **Resource Details (General Info)**: Identifies the deliverer by name and sets their starting point, known as the departure location.
 * **Vehicles tab**: Defines the primary way the deliverer travels, by selecting the means of transportation.
 * **Vehicles Capacities tab**: Defines what the resource, or their assigned vehicle, can carry. You can add vehicle capacities so that constraints are met during planning.
 * **Working Time and Planning tabs**: Define the availability of the deliverer. You select whether the automatic start time feature is active, define work slots, and schedule lunch breaks.
 * **Days Off tab**: Schedules the dates when the resource is unavailable.
 
+## Create a team
+
+Each resource belongs to a team. Create the team first, unless you already have the team that you need.
+
+1. Go to **My deliverers**. The **My teams** list opens.
+2. Click **Actions**, and then click **Add**.
+3. In the **Add a team** window, enter the **Name** of the team and select the **Agency**.
+4. Click **Add** to create the team. To create the first resource of the team right away, click **Add and create resource**.
+
+<figure><img src="../.gitbook/assets/ts-add-team.png" alt="Add a team window with the team name and the agency"><figcaption></figcaption></figure>
+
 ## Start a new resource
 
-1. Go to the **Resource** page.
-2. Click **Add** in the **Actions** menu.
+1. In **My deliverers**, click the **open** icon at the start of the row of the team. The resources of the team are listed.
+2. Click **Actions**, and then click **Add**. The **Add a deliverer** form opens.
 
 <figure><img src="../.gitbook/assets/image (11).png" alt=""><figcaption></figcaption></figure>
 
