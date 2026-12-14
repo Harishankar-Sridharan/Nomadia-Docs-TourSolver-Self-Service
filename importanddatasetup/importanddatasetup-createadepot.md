@@ -69,13 +69,23 @@ The depot is created successfully.
 
 Use the import and export functions to manage several depots at once.
 
-1. On the main depot management screen, click the **Actions** menu.
-2. Click **Export** to download the file.
+### Export depots
 
-<figure><img src="../.gitbook/assets/image (29).png" alt=""><figcaption></figcaption></figure>
+1. On the main depot management screen, select the depot that you want to export. To select several depots, tick the box at the start of each row. To select all depots, tick the box in the table header. The counter at the bottom left shows how many depots you selected, for example **Selection: 1 - Total: 2**.
+2. Click the **Actions** menu.
+3. Click **Export** to download the file.
 
-3. Click **Import**.
-4. Select **Browse Excel** to choose a file, or drag and drop your file into the upload area.
+<figure><img src="../.gitbook/assets/ts-depot-select-before-export.png" alt="Manage depots list with one depot selected and the Actions menu open"><figcaption></figcaption></figure>
+
+{% hint style="warning" %}
+**Select before you export**: The export includes only the selected depots. If you do not select any depot, the export includes all your depots.
+{% endhint %}
+
+### Import depots
+
+1. Click the **Actions** menu.
+2. Click **Import**.
+3. Select **Browse Excel** to choose a file, or drag and drop your file into the upload area.
 
 <figure><img src="../.gitbook/assets/image (30).png" alt=""><figcaption></figcaption></figure>
 
