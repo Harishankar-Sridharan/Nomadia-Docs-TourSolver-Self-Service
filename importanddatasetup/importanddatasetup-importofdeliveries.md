@@ -40,7 +40,7 @@ Tell the system which columns of your spreadsheet correspond to the system field
 
 <figure><img src="../.gitbook/assets/image (7) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
-2. In the mapping window, match your Excel fields with the required server fields.
+2. TourSolver first checks your addresses automatically. Then the mapping window opens. Match your Excel fields with the required server fields.
 3. If a field is already matched correctly, as happens when you use the template, skip the mapping for that field.
 
 To reset or adjust a field mapping, for example **Customer ID** and **Name**:
@@ -74,7 +74,7 @@ To reset or adjust a field mapping, for example **Customer ID** and **Name**:
 
 <figure><img src="../.gitbook/assets/image (14).png" alt=""><figcaption></figcaption></figure>
 
-2. The map view appears and displays your locations with geocoding colors.
+2. The **Refine the addresses** page appears. It lists your deliveries with their geocoding colors and shows them on the map.
 
 <figure><img src="../.gitbook/assets/image (15).png" alt=""><figcaption></figcaption></figure>
 
@@ -83,7 +83,7 @@ To reset or adjust a field mapping, for example **Customer ID** and **Name**:
 
 <figure><img src="../.gitbook/assets/image (16).png" alt=""><figcaption></figcaption></figure>
 
-5. Click **Optimize my routes** to begin the route calculation.
+5. Click **Create the tour plan** to begin the route calculation.
 
 <figure><img src="../.gitbook/assets/image (17).png" alt=""><figcaption></figcaption></figure>
 
