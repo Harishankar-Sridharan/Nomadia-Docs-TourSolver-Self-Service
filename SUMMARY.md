@@ -65,6 +65,7 @@
     * [Unassign routes](simulation/simulation-routes-unassign.md)
     * [Reorder routes](simulation/simulation-routes-reorder.md)
     * [Reverse routes](simulation/simulation-routes-reverse.md)
+    * [Move a visit to another route](simulation/simulation-routes-move-visit.md)
     * [Lock and unlock routes](simulation/simulation-routes-lock-unlock.md)
     * [Delete routes](simulation/simulation-routes-delete.md)
     * [Customize the routes list](simulation/simulation-routes-customize-list.md)

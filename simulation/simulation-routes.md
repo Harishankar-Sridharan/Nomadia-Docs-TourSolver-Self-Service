@@ -33,6 +33,7 @@ Each route has its own color, which you also see on the map and in the eye icon 
 * [Unassign routes](simulation-routes-unassign.md): Remove the assignment of the selected routes.
 * [Reorder routes](simulation-routes-reorder.md): Change the order of the stops on the selected routes.
 * [Reverse routes](simulation-routes-reverse.md): Reverse the order of the stops on the selected routes.
+* [Move a visit to another route](simulation-routes-move-visit.md): Move a visit from one route to another with Assign deliveries.
 * [Lock and unlock routes](simulation-routes-lock-unlock.md): Keep routes as they are, or make them changeable again.
 * [Delete routes](simulation-routes-delete.md): Remove the selected routes from the simulation.
 * [Customize the routes list](simulation-routes-customize-list.md): Choose the columns and change the route colors.

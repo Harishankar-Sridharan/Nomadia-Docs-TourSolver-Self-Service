@@ -115,6 +115,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | [Manage deliveries](../simulation/simulation-deliveries.md) | Simulation | This page explains how to use the Deliveries panel to find deliveries in a simulation and change how they are planned. |
 | [Manage routes](../simulation/simulation-routes.md) | Simulation | This page explains how to use the Routes panel to review and change the routes in a simulation. |
 | [Modify Address of a Delivery](../importanddatasetup/modifyaddressofadelivery.md) | Import and Data setup | Update the address of an existing delivery and recalculate your routes. |
+| [Move a visit to another route](../simulation/simulation-routes-move-visit.md) | Simulation | This page explains how to move a visit from one route to another with Assign deliveries. |
 | [Modifying a Resource and Associated Constraints](../resource-and-vehicle-management/modifying-a-resource-and-associated-constraints.md) | Resource and Vehicle Management | Change the scheduling, the locations, and the capacities of your resources, and the constraints that govern them. |
 
 ## N
