@@ -118,6 +118,10 @@ On the map view, the colors tell you whether your addresses were located (geocod
 {% endhint %}
 
 {% hint style="info" %}
+**Check the automatic mapping**: If your file does not use the sample template, TourSolver maps your columns automatically (AI auto-mapping). A banner shows how many fields were mapped automatically and which fields need review. Check the fields that need review before you click **Next**.
+{% endhint %}
+
+{% hint style="info" %}
 **Change a mapping quickly**: Choose to **ignore** the current mapping, then select the correct field name immediately. This is quicker than correcting the data in your spreadsheet outside of the system.
 {% endhint %}
 
