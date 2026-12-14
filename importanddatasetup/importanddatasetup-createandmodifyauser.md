@@ -56,10 +56,14 @@ Use this option to onboard a new employee who needs a unique login ID and define
 <figure><img src="../.gitbook/assets/ImportandDataSetup-CreateandModifyaUser_timestamp_0_to_20%E2%80%930_to_27.gif" alt=""><figcaption></figcaption></figure>
 
 3. In the **Access** section, enter the **Login ID**, **First Name**, and **Last Name**.
-4. Set the **Access Type**. For web access, turn on **Web Access**. For mobile access, turn on **Mobile Access**.
-5. Enter the **password**.
+4. Set the access type. For a web user, turn on **Enabled** under **Web access**. For a mobile user, turn on **Enabled** under **Mobile access**.
+5. For a mobile user only, enter the **Password (mobile app)**. Do not enter a password for a web user: TourSolver sends them an onboarding email, and they set their own password with the link in this email. See [Resend the invitation email](#resend-the-invitation-email).
 
-<figure><img src="../.gitbook/assets/image (3) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/ts-user-access-web-mobile.png" alt="Access tab of a new user: Web access has no password, and Mobile access has a Password (mobile app) field"><figcaption></figcaption></figure>
+
+{% hint style="info" %}
+**Password only for a mobile user**: The **Password (mobile app)** field appears only when you turn on **Mobile access**, and it is required. **Web access** has no password field, because the web user sets the password from the onboarding email.
+{% endhint %}
 
 <figure><img src="../.gitbook/assets/ImportandDataSetup-CreateandModifyaUser_timestamp_1_to_09%E2%80%931_to_18.gif" alt=""><figcaption></figcaption></figure>
 
@@ -190,7 +194,7 @@ If you cannot find the user, the email address may be used in another TourSolver
 {% endhint %}
 
 {% hint style="warning" %}
-**Password requirement**: The password must be **8 characters** long and include at least **one numeric** character and **one special character**.
+**Password requirement**: The mobile app password must be **8 characters** long and include at least **one numeric** character and **one special character**.
 {% endhint %}
 
 ## Related topics
