@@ -52,7 +52,7 @@ To reset or adjust a field mapping, for example **Customer ID** and **Name**:
 
 <figure><img src="../.gitbook/assets/ImportandDataSetup-ImportofDeliveries_timestamp_1_to_58%E2%80%932_to_00.gif" alt=""><figcaption></figcaption></figure>
 
-6. Click **show all** to view all the possible field options. To find a constraint easily, use the search field: it autocompletes as you type.
+6. Click **show all** to view all the possible field options. To find a constraint easily, use the **Find your constraint** search field: it autocompletes as you type.
 
 <figure><img src="../.gitbook/assets/image (10) (1).png" alt=""><figcaption></figcaption></figure>
 
@@ -87,7 +87,7 @@ To reset or adjust a field mapping, for example **Customer ID** and **Name**:
 
 <figure><img src="../.gitbook/assets/image (17).png" alt=""><figcaption></figcaption></figure>
 
-6. The system starts the calculation.
+6. In the **Define the scope of the optimization** window, check the period and the resources. Then click **Start optimization** to start the calculation, or **Open the plan without optimization** to open the plan without calculating the routes.
 
 <figure><img src="../.gitbook/assets/image (18).png" alt=""><figcaption></figcaption></figure>
 
