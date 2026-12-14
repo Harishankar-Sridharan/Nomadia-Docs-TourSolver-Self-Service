@@ -30,8 +30,6 @@ The sample file shows the expected format and makes your file ready for import i
 
 <figure><img src="../.gitbook/assets/image (6) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/ImportandDataSetup-ImportofDeliveries_timestamp_0_to_14%E2%80%930_to_18.gif" alt=""><figcaption></figcaption></figure>
-
 ## Import data and map the fields
 
 Tell the system which columns of your spreadsheet correspond to the system fields, such as Customer ID or Name.
@@ -49,8 +47,6 @@ To reset or adjust a field mapping, for example **Customer ID** and **Name**:
 5. Click _ignored_ to map the field to a different constraint of TourSolver.
 
 <figure><img src="../.gitbook/assets/image (9) (1).png" alt=""><figcaption></figcaption></figure>
-
-<figure><img src="../.gitbook/assets/ImportandDataSetup-ImportofDeliveries_timestamp_1_to_58%E2%80%932_to_00.gif" alt=""><figcaption></figcaption></figure>
 
 6. Click **show all** to view all the possible field options. To find a constraint easily, use the **Find your constraint** search field: it autocompletes as you type.
 
@@ -103,17 +99,13 @@ On the map view, the colors tell you whether your addresses were located (geocod
 
 <figure><img src="../.gitbook/assets/msedge_I56jJ1SpJB.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image%20(31).png" alt=""><figcaption></figcaption></figure>
-
 * **Red** indicates that the location was geocoded only at the city or postal code level.
 
 <figure><img src="../.gitbook/assets/ts-import-red-geocoding.png" alt=""><figcaption></figcaption></figure>
 
 * **Gray** indicates that the location was not geocoded.
 
-<figure><img src="../.gitbook/assets/image (20).png" alt=""><figcaption></figcaption></figure>
-
-<figure><img src="../.gitbook/assets/image%20(32).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/ts-import-gray-geocoding.png" alt=""><figcaption></figcaption></figure>
 
 ## Tips
 
