@@ -54,12 +54,16 @@ Let your resources reload or unload at your depots during the route, pass throug
 
 1. In **Manage depots**, click the **Edit** icon of the depot.
 2. Click the **Planning** tab.
-3. Enter the **Opening days**, for example **1-7**, and the **Opening times Start** and **End**.
+3. Enter the **Opening days**, for example **1-5**, and the **Opening times 1 Start** and **End**, for example **8:00 AM** and **6:00 PM**. Click the clock icon to pick a time, or type it.
 4. Click **Save**.
 
-<figure><img src="../.gitbook/assets/Reloads_DepotPlanning_001.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/ts-depot-opening-times.png" alt="Planning tab of a depot with the opening days and the start and end times"><figcaption></figcaption></figure>
 
-For a depot or a visit that is open across midnight, enter the end time after 24:00 in your import file, for example **23:00** to **26:00**. A time window that ends before it starts is not valid. See [Diagnose Unplanned Visits and Inconsistent Routes](diagnose-unplanned-visits-and-inconsistent-routes.md#fix-the-time-windows).
+{% hint style="warning" %}
+**Keep the times within one day**: The start and the end must be on the same day, between 12:00 AM and 11:59 PM (00:00 to 23:59), and the end must be later than the start. Times after 24:00, such as 26:00, are not supported, and a time window that crosses midnight is not supported. To plan a window around midnight, shift the times so that they fall within the same day, as described in [Opening/closing Hours 1 to 10](https://nomadia-docs.gitbook.io/products/solver-constraints/my-deliveries/availability/opening-closing-hours-1-to-10).
+{% endhint %}
+
+The time format follows the **Time system** of your preferences: **12h AM/PM** or **24h**.
 
 ## Follow the reloads in the mobile app
 
