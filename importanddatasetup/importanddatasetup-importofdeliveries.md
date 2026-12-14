@@ -1,4 +1,4 @@
-﻿# Import of Deliveries
+# Import of Deliveries
 
 Upload a list of addresses and customer information, match your spreadsheet columns to the TourSolver fields, review the geocoding results on the map, and start optimizing your routes.
 
@@ -76,7 +76,7 @@ To reset or adjust a field mapping, for example **Customer ID** and **Name**:
 
 2. The **Refine the addresses** page appears. It lists your deliveries with their geocoding colors and shows them on the map.
 
-<figure><img src="../.gitbook/assets/image (15).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/ts-import-refine-addresses.png" alt=""><figcaption></figcaption></figure>
 
 3. Review the **locations** and their **colors**.
 4. If you see gray locations, the system did not find those addresses. Review and correct them in your original data before you optimize the routes.
@@ -85,11 +85,11 @@ To reset or adjust a field mapping, for example **Customer ID** and **Name**:
 
 5. Click **Create the tour plan** to begin the route calculation.
 
-<figure><img src="../.gitbook/assets/image (17).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/ts-import-create-tour-plan.png" alt=""><figcaption></figcaption></figure>
 
 6. In the **Define the scope of the optimization** window, check the period and the resources. Then click **Start optimization** to start the calculation, or **Open the plan without optimization** to open the plan without calculating the routes.
 
-<figure><img src="../.gitbook/assets/image (18).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/ts-import-optimization-scope.png" alt=""><figcaption></figcaption></figure>
 
 ## Understand the geocoding status
 
@@ -106,6 +106,9 @@ On the map view, the colors tell you whether your addresses were located (geocod
 <figure><img src="../.gitbook/assets/image%20(31).png" alt=""><figcaption></figcaption></figure>
 
 * **Red** indicates that the location was geocoded only at the city or postal code level.
+
+<figure><img src="../.gitbook/assets/ts-import-red-geocoding.png" alt=""><figcaption></figcaption></figure>
+
 * **Gray** indicates that the location was not geocoded.
 
 <figure><img src="../.gitbook/assets/image (20).png" alt=""><figcaption></figcaption></figure>
