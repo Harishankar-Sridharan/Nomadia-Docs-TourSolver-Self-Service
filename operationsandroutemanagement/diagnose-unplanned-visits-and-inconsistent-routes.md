@@ -45,7 +45,7 @@ For the messages about capacities, skills, and working days, see [Why are no vis
 **Reasons**: "None of the available resources is compatible with the client.", "The time window end time is earlier than the start time.", or "The time window seems extremely short."
 
 * **End before the start**: Check that the closing time is later than the opening time.
-* **Window that crosses midnight**: Enter the closing time after 24:00. For example, for a visit from 11:00 PM to 2:00 AM, enter **23:00** to **26:00**. If you enter 11:00 PM to 2:00 AM, the closing time is earlier than the opening time, and the visit is not planned.
+* **Window that crosses midnight**: Time windows that cross midnight and times after 24:00 are not supported. Shift the times so that they fall within the same day, for example 7:00 PM to 11:00 PM instead of 11:00 PM to 3:00 AM, and add the shift back to the planned times after the optimization. See [Opening/closing Hours 1 to 10](https://nomadia-docs.gitbook.io/products/solver-constraints/my-deliveries/availability/opening-closing-hours-1-to-10). If the closing time is earlier than the opening time, the visit is not planned.
 * **Short window**: Check that the visit duration fits in the time window.
 * **Opening days**: Give each **Opening time** an **Opening day** with the same number. The opening days of the visits also limit the days that you can select in **Define the scope of the optimization**.
 
@@ -113,7 +113,7 @@ UseCase_RouteDiagnosis.xlsx
 | **U03** | Time window of 5 minutes, from 9:00 AM to 9:05 AM. | Planned, because the visit starts within the window. |
 | **U04** | Visit frequency **2/5**, but the opening days of U02 and U03 limit the period to one day. | "The frequency denominator is bigger than the number of days" |
 
-In this use case, 11 deliveries are planned and 3 are unplanned. To plan them, remove U01, enter the time window of U02 as 23:00 to 26:00, and optimize a period of at least five days for U04.
+In this use case, 11 deliveries are planned and 3 are unplanned. To plan them, remove U01, shift the time window of U02 to 7:00 PM to 10:00 PM (4 hours earlier) and add the 4 hours back to the planned time after the optimization, and optimize a period of at least five days for U04.
 
 ## Tips
 

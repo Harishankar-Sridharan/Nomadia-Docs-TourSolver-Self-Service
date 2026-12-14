@@ -63,7 +63,7 @@ Find out why TourSolver shows the message "There are no planned visits, check th
 **Reason**: "The time window end time is earlier than the start time.", "An opening time is ignored: it only applies on the days of the Opening days with the same number, and none is defined.", or "No resource can be found with enough work time."
 
 * Check that the closing time is later than the opening time.
-* For a time window that crosses midnight, enter the closing time after 24:00, for example 23:00 to 26:00.
+* A time window that crosses midnight is not supported. Shift the times so that they fall within the same day, for example 7:00 PM to 11:00 PM instead of 11:00 PM to 3:00 AM. See [Opening/closing Hours 1 to 10](https://nomadia-docs.gitbook.io/products/solver-constraints/my-deliveries/availability/opening-closing-hours-1-to-10).
 * Check that each **Opening time** has an **Opening day** with the same number.
 * Check that the visit duration fits in the time window and in the working time of the resources.
 
