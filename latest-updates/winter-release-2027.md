@@ -1,6 +1,6 @@
 # Winter Release 2027
 
-The Winter Release 2027 makes your route tables and your workspace easier to use. Highlights include a one-click toggle that expands the Gantt view of the route tables, so that the time axis takes the full width of the table and your choice is remembered for the next time, and custom workspace layouts that you save once, switch in one click and share with your team.
+The Winter Release 2027 makes your route tables and your workspace easier to use. Highlights include a one-click toggle that expands the Gantt view of the route tables, so that the time axis takes the full width of the table and your choice is remembered for the next time, custom workspace layouts that you save once, switch in one click and share with your team, and a vehicle editor inside the simulation to test vehicle constraints without touching your permanent settings.
 
 Use the table below to open the guide for each new feature.
 
@@ -8,9 +8,11 @@ Use the table below to open the guide for each new feature.
 | --- | ------- | ---------- |
 | 1   | Operations and Route Management | [Operations and Route Management > Expand or Compress the Gantt View](../operationsandroutemanagement/expand-or-compress-the-gantt-view.md) |
 | 2   | Operations and Route Management | [Operations and Route Management > Custom Workspace Layouts](../operationsandroutemanagement/custom-workspace-layouts.md) |
+| 3   | Operations and Route Management | [Operations and Route Management > Edit Vehicles from a Simulation](../operationsandroutemanagement/edit-vehicles-from-a-simulation.md) |
 
 ## Related topics
 
 * [Latest updates](README.md)
 * [Expand or Compress the Gantt View](../operationsandroutemanagement/expand-or-compress-the-gantt-view.md)
 * [Custom Workspace Layouts](../operationsandroutemanagement/custom-workspace-layouts.md)
+* [Edit Vehicles from a Simulation](../operationsandroutemanagement/edit-vehicles-from-a-simulation.md)
