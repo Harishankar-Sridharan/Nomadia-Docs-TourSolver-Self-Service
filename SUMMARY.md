@@ -7,6 +7,8 @@
 * [Getting-Started](first-steps/README.md)
   * [Signup Process](first-steps/gettingstarted-signupprocess.md)
   * [Log in to TourSolver](first-steps/log-in-to-toursolver.md)
+* [Latest updates](latest-updates/README.md)
+  * [Winter Release 2027](latest-updates/winter-release-2027.md)
 
 ## Administrator guide
 
@@ -37,6 +39,7 @@
   * [Start Routes from a Forward Depot](operationsandroutemanagement/start-routes-from-a-forward-depot.md)
   * [Optimize over Several Weeks with Frequencies](operationsandroutemanagement/optimize-over-several-weeks-with-frequencies.md)
   * [Edit Routes Manually: Reorder, Lock, and Undo](operationsandroutemanagement/edit-routes-manually-reorder-lock-and-undo.md)
+  * [Expand or Compress the Gantt View](operationsandroutemanagement/expand-or-compress-the-gantt-view.md)
   * [Assign Territories (Sectorization)](operationsandroutemanagement/assign-territories-sectorization.md)
   * [Create a Monitoring Dashboard](operationsandroutemanagement/create-a-monitoring-dashboard.md)
 * [Simulation](simulation/simulation.md)

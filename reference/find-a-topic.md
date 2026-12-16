@@ -56,6 +56,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | [Edit Routes Manually: Reorder, Lock, and Undo](../operationsandroutemanagement/edit-routes-manually-reorder-lock-and-undo.md) | Operations and Route Management | Change your routes after the optimization: reorder or lock a route, undo a manual change, assign a visit by hand, and assign a visit to a resource that has no route yet. |
 | [End of Visit](../customer-communication/end-of-visit.md) | Customer Communication | Send your customer an email with a PDF proof of delivery (PoD) once the delivery is completed. |
 | [Evaluate your Existing Routes](../operationsandroutemanagement/evaluate-your-existing-routes.md) | Operations and Route Management | Import the routes that your drivers already followed, for example last week or last month, compare them with the routes that TourSolver optimizes, and measure the gain in kilometers and drive duration. |
+| [Expand or Compress the Gantt View](../operationsandroutemanagement/expand-or-compress-the-gantt-view.md) | Operations and Route Management | Hide the Date and Deliverer columns of a route table in one click, so that the time axis takes the full width and you can read the timing of each stop. |
 | [Export my Routes](../operationsandroutemanagement/operationsandroutemanagement-exportmyroutes.md) | Operations and Route Management | Select, customize, and export your completed routes, for example to Excel or to a calendar. |
 
 ## F
@@ -103,6 +104,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
+| [Latest updates](../latest-updates/README.md) | Latest updates | Find the new features of each TourSolver release. |
 | [Lock and unlock deliveries](../simulation/simulation-deliveries-lock-unlock.md) | Simulation | This page explains how to lock deliveries to keep them as they are, and how to unlock them again. |
 | [Lock and unlock routes](../simulation/simulation-routes-lock-unlock.md) | Simulation | This page explains how to lock routes to keep them as they are, and how to unlock them again. |
 | [Log in to TourSolver](../first-steps/log-in-to-toursolver.md) | Getting-Started | Log in to TourSolver, reset a forgotten password, and log out at the end of your session. |
@@ -206,6 +208,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | [Why is my Excel export empty, incomplete, or failed?](../faq/why-is-my-excel-export-empty-incomplete-or-failed.md) | FAQ | Solve the most common problems with the Excel export of your routes: empty columns, missing fields, wrong dates, and the message "Export failed". |
 | [Why is my optimization slow, stuck, or interrupted?](../faq/why-is-my-optimization-slow-stuck-or-interrupted.md) | FAQ | Find out why an optimization takes a long time, seems stuck, or shows the message "The simulation was interrupted", and how to get a result faster. |
 | [Why is my PDF document missing its logo or empty?](../faq/why-is-my-pdf-document-missing-its-logo-or-empty.md) | FAQ | Create a document template from a Word file, show your logo in the documents, and solve the most common problems with the generated PDF documents. |
+| [Winter Release 2027](../latest-updates/winter-release-2027.md) | Latest updates | See the new features of the Winter Release 2027 and open the guide of each one. |
 
 ## Related topics
 

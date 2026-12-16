@@ -37,6 +37,7 @@ Each route has its own color, which you also see on the map and in the eye icon 
 * [Lock and unlock routes](simulation-routes-lock-unlock.md): Keep routes as they are, or make them changeable again.
 * [Delete routes](simulation-routes-delete.md): Remove the selected routes from the simulation.
 * [Customize the routes list](simulation-routes-customize-list.md): Choose the columns and change the route colors.
+* [Expand or Compress the Gantt View](../operationsandroutemanagement/expand-or-compress-the-gantt-view.md): Hide the Date and Deliverer columns to give the timeline more room.
 
 ## Result
 

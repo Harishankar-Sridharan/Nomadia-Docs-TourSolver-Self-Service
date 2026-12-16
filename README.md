@@ -43,6 +43,7 @@ No installation is needed: TourSolver runs in your browser and is hosted on Micr
 | Section | What you will find |
 | ------- | ------------------ |
 | [Getting-Started](first-steps/README.md) | Create your TourSolver account and learn what you can do with the platform. |
+| [Latest updates](latest-updates/README.md) | The new features of each TourSolver release, such as the Winter Release 2027. |
 
 ### Administrator guide
 
@@ -84,6 +85,8 @@ No installation is needed: TourSolver runs in your browser and is hosted on Micr
 | Create a resource | [Creating a Resource](resource-and-vehicle-management/creating-a-resource.md) |
 | Optimize my deliveries | [Optimize your Deliveries](operationsandroutemanagement/operationsandroutemanagement-optimizeyourdeliveries.md) |
 | Change routes by hand | [Edit Routes Manually: Reorder, Lock, and Undo](operationsandroutemanagement/edit-routes-manually-reorder-lock-and-undo.md) |
+| Give the Gantt timeline more room | [Expand or Compress the Gantt View](operationsandroutemanagement/expand-or-compress-the-gantt-view.md) |
+| See what's new in TourSolver | [Winter Release 2027](latest-updates/winter-release-2027.md) |
 | Understand why visits aren't planned | [Diagnose Unplanned Visits and Inconsistent Routes](operationsandroutemanagement/diagnose-unplanned-visits-and-inconsistent-routes.md) and [Why are no visits planned after the optimization?](faq/why-are-no-visits-planned-after-the-optimization.md) |
 | Send routes to my drivers' phones | [Share a Tour with the Mobile App](operationsandroutemanagement/operationsandroutemanagement-shareatourwiththemobileapp.md) |
 | Export my routes | [Export my Routes](operationsandroutemanagement/operationsandroutemanagement-exportmyroutes.md) |
