@@ -43,6 +43,7 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 | **Unplanned visit** | A delivery that the optimization couldn't place in any route. See [Diagnose Unplanned Visits and Inconsistent Routes](../operationsandroutemanagement/diagnose-unplanned-visits-and-inconsistent-routes.md) and [Why are no visits planned after the optimization?](../faq/why-are-no-visits-planned-after-the-optimization.md). |
 | **Variable speeds** | Speeds that change with the time of day, to reflect traffic. See [Configure Variable Speeds](../resource-and-vehicle-management/configure-variable-speeds.md). |
 | **Waiting time** | Time when a resource waits at a visit before its time slot opens. See [Why do I have waiting time in my route plan?](../faq/13.-why-do-i-have-waiting-time-in-my-route-plan.md). |
+| **Workspace layout** | A named arrangement of the panels of a page, which you save with **Save view as** and open from the **Layout** switcher. A layout can be visible only to you or to your whole team. See [Custom Workspace Layouts](../operationsandroutemanagement/custom-workspace-layouts.md). |
 
 ## Related topics
 

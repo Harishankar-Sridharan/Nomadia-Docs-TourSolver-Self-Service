@@ -86,6 +86,7 @@ No installation is needed: TourSolver runs in your browser and is hosted on Micr
 | Optimize my deliveries | [Optimize your Deliveries](operationsandroutemanagement/operationsandroutemanagement-optimizeyourdeliveries.md) |
 | Change routes by hand | [Edit Routes Manually: Reorder, Lock, and Undo](operationsandroutemanagement/edit-routes-manually-reorder-lock-and-undo.md) |
 | Give the Gantt timeline more room | [Expand or Compress the Gantt View](operationsandroutemanagement/expand-or-compress-the-gantt-view.md) |
+| Save and switch my panel layouts | [Custom Workspace Layouts](operationsandroutemanagement/custom-workspace-layouts.md) |
 | See what's new in TourSolver | [Winter Release 2027](latest-updates/winter-release-2027.md) |
 | Understand why visits aren't planned | [Diagnose Unplanned Visits and Inconsistent Routes](operationsandroutemanagement/diagnose-unplanned-visits-and-inconsistent-routes.md) and [Why are no visits planned after the optimization?](faq/why-are-no-visits-planned-after-the-optimization.md) |
 | Send routes to my drivers' phones | [Share a Tour with the Mobile App](operationsandroutemanagement/operationsandroutemanagement-shareatourwiththemobileapp.md) |
