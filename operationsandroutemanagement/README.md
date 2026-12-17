@@ -21,6 +21,7 @@ Use the pages in this section to optimize your deliveries, share your routes, an
 * **Expand or Compress the Gantt View**: Hide the Date and Deliverer columns in one click to give the timeline of the route table more room.
 * **Custom Workspace Layouts**: Save your panel arrangement as a named layout, switch layouts in one click, and share a layout with your team.
 * **Edit Vehicles from a Simulation**: Test vehicle constraints in a simulation without changing the permanent settings, then push the changes that work.
+* **Plan Night Shifts with an Optimization Start Time**: Start the optimization at a time of day, so that night crews are planned correctly and day crews move to the next day automatically.
 * **Assign Territories (Sectorization)**: Create balanced territories and assign a resource to each territory.
 * **Create a Monitoring Dashboard**: Create a dashboard with the indicators that you want to follow.
 
@@ -39,6 +40,7 @@ Use the pages in this section to optimize your deliveries, share your routes, an
 * [Expand or Compress the Gantt View](expand-or-compress-the-gantt-view.md)
 * [Custom Workspace Layouts](custom-workspace-layouts.md)
 * [Edit Vehicles from a Simulation](edit-vehicles-from-a-simulation.md)
+* [Plan Night Shifts with an Optimization Start Time](plan-night-shifts-with-an-optimization-start-time.md)
 * [Assign Territories (Sectorization)](assign-territories-sectorization.md)
 * [Create a Monitoring Dashboard](create-a-monitoring-dashboard.md)
 

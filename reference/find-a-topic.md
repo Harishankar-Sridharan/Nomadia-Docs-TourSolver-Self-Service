@@ -142,6 +142,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
+| [Plan Night Shifts with an Optimization Start Time](../operationsandroutemanagement/plan-night-shifts-with-an-optimization-start-time.md) | Operations and Route Management | Set the time of day when the optimization starts, check the start day (D or D+1) of each resource, and see why each crew starts on that day. |
 | [Plan Reloads, Multi-Depot and Overnight Routes](../operationsandroutemanagement/plan-reloads-multi-depot-and-overnight-routes.md) | Operations and Route Management | Let your resources reload or unload at your depots during the route, pass through several depots, follow the reloads in the mobile app, and plan routes over several days with nights out. |
 
 ## R

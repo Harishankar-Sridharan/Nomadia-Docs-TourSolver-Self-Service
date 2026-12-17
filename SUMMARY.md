@@ -42,6 +42,7 @@
   * [Expand or Compress the Gantt View](operationsandroutemanagement/expand-or-compress-the-gantt-view.md)
   * [Custom Workspace Layouts](operationsandroutemanagement/custom-workspace-layouts.md)
   * [Edit Vehicles from a Simulation](operationsandroutemanagement/edit-vehicles-from-a-simulation.md)
+  * [Plan Night Shifts with an Optimization Start Time](operationsandroutemanagement/plan-night-shifts-with-an-optimization-start-time.md)
   * [Assign Territories (Sectorization)](operationsandroutemanagement/assign-territories-sectorization.md)
   * [Create a Monitoring Dashboard](operationsandroutemanagement/create-a-monitoring-dashboard.md)
 * [Simulation](simulation/simulation.md)
