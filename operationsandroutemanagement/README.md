@@ -22,6 +22,8 @@ Use the pages in this section to optimize your deliveries, share your routes, an
 * **Custom Workspace Layouts**: Save your panel arrangement as a named layout, switch layouts in one click, and share a layout with your team.
 * **Edit Vehicles from a Simulation**: Test vehicle constraints in a simulation without changing the permanent settings, then push the changes that work.
 * **Plan Night Shifts with an Optimization Start Time**: Start the optimization at a time of day, so that night crews are planned correctly and day crews move to the next day automatically.
+* **Identify Multi-Day Routes on Fulfillment**: See which day of a multi-day route you are following, with a D1, D2 or D3 badge.
+* **Rename a Route in a Simulation**: Rename the routes of a scenario right inside the simulation.
 * **Assign Territories (Sectorization)**: Create balanced territories and assign a resource to each territory.
 * **Create a Monitoring Dashboard**: Create a dashboard with the indicators that you want to follow.
 
@@ -43,6 +45,8 @@ Use the pages in this section to optimize your deliveries, share your routes, an
 * [Plan Night Shifts with an Optimization Start Time](plan-night-shifts-with-an-optimization-start-time.md)
 * [Assign Territories (Sectorization)](assign-territories-sectorization.md)
 * [Create a Monitoring Dashboard](create-a-monitoring-dashboard.md)
+* [Identify Multi-Day Routes on Fulfillment](identify-multi-day-routes-on-fulfillment.md)
+* [Rename a Route in a Simulation](rename-a-route-in-a-simulation.md)
 
 ## Tips
 

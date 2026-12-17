@@ -20,11 +20,14 @@
   * [Manage Agencies](importanddatasetup/manage-agencies.md)
   * [Fix Addresses That Are Not Geocoded](importanddatasetup/fix-addresses-that-are-not-geocoded.md)
   * [Create and Use Forbidden Transit Areas](importanddatasetup/create-and-use-forbidden-transit-areas.md)
+  * [Configure the Header Tab Order and Visibility](importanddatasetup/configure-the-header-tab-order-and-visibility.md)
 * [Resource and Vehicle Management](resource-and-vehicle-management/README.md)
   * [Creating a Resource](resource-and-vehicle-management/creating-a-resource.md)
   * [Modifying a Resource and Associated Constraints](resource-and-vehicle-management/modifying-a-resource-and-associated-constraints.md)
   * [Rename a Quantity of a Vehicle](resource-and-vehicle-management/rename-a-quantity-of-a-vehicle.md)
   * [Configure Variable Speeds](resource-and-vehicle-management/configure-variable-speeds.md)
+  * [Show Team and Vehicle Identifiers](resource-and-vehicle-management/show-team-and-vehicle-identifiers.md)
+  * [Edit Opening Windows](resource-and-vehicle-management/edit-opening-windows.md)
 
 ## Operations guide
 
@@ -43,6 +46,8 @@
   * [Custom Workspace Layouts](operationsandroutemanagement/custom-workspace-layouts.md)
   * [Edit Vehicles from a Simulation](operationsandroutemanagement/edit-vehicles-from-a-simulation.md)
   * [Plan Night Shifts with an Optimization Start Time](operationsandroutemanagement/plan-night-shifts-with-an-optimization-start-time.md)
+  * [Identify Multi-Day Routes on Fulfillment](operationsandroutemanagement/identify-multi-day-routes-on-fulfillment.md)
+  * [Rename a Route in a Simulation](operationsandroutemanagement/rename-a-route-in-a-simulation.md)
   * [Assign Territories (Sectorization)](operationsandroutemanagement/assign-territories-sectorization.md)
   * [Create a Monitoring Dashboard](operationsandroutemanagement/create-a-monitoring-dashboard.md)
 * [Simulation](simulation/simulation.md)

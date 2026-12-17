@@ -16,6 +16,7 @@ Use the pages in this section to set up your depots and users and to import your
 * **Manage Agencies**: Share resources between agencies, and move users and deliverers to another agency.
 * **Fix Addresses That Are Not Geocoded**: Check the geocoding accuracy of your addresses and correct the wrong ones.
 * **Create and Use Forbidden Transit Areas**: Draw the areas that your vehicles must not drive through, and use them in the optimization.
+* **Configure the Header Tab Order and Visibility**: Choose the order and the visibility of the header tabs for every user.
 
 ## Features
 
@@ -26,6 +27,7 @@ Use the pages in this section to set up your depots and users and to import your
 * [Manage Agencies](manage-agencies.md)
 * [Fix Addresses That Are Not Geocoded](fix-addresses-that-are-not-geocoded.md)
 * [Create and Use Forbidden Transit Areas](create-and-use-forbidden-transit-areas.md)
+* [Configure the Header Tab Order and Visibility](configure-the-header-tab-order-and-visibility.md)
 
 ## Tips
 

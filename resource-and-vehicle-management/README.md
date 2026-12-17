@@ -13,6 +13,8 @@ Use the pages in this section to create and manage the resources and the vehicle
 * **Modifying a Resource and Associated Constraints**: Change the locations, the capacities, and the work times of a resource.
 * **Rename a Quantity of a Vehicle**: Personalize the names of the vehicle quantities.
 * **Configure Variable Speeds**: Apply different speeds according to the time of day, for example during rush hours.
+* **Show Team and Vehicle Identifiers**: Find the internal IDs of your teams and vehicles in the interface and in the exports.
+* **Edit Opening Windows**: Set the opening hours, shift windows and recurring schedules of vehicles, resources and depots.
 
 ## Features
 
@@ -20,6 +22,8 @@ Use the pages in this section to create and manage the resources and the vehicle
 * [Modifying a Resource and Associated Constraints](modifying-a-resource-and-associated-constraints.md)
 * [Rename a Quantity of a Vehicle](rename-a-quantity-of-a-vehicle.md)
 * [Configure Variable Speeds](configure-variable-speeds.md)
+* [Show Team and Vehicle Identifiers](show-team-and-vehicle-identifiers.md)
+* [Edit Opening Windows](edit-opening-windows.md)
 
 ## Tips
 

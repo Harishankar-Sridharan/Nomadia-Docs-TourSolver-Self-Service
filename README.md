@@ -89,6 +89,11 @@ No installation is needed: TourSolver runs in your browser and is hosted on Micr
 | Save and switch my panel layouts | [Custom Workspace Layouts](operationsandroutemanagement/custom-workspace-layouts.md) |
 | Test vehicle changes without touching the permanent settings | [Edit Vehicles from a Simulation](operationsandroutemanagement/edit-vehicles-from-a-simulation.md) |
 | Plan night crews that work past midnight | [Plan Night Shifts with an Optimization Start Time](operationsandroutemanagement/plan-night-shifts-with-an-optimization-start-time.md) |
+| Follow a route that runs over several days | [Identify Multi-Day Routes on Fulfillment](operationsandroutemanagement/identify-multi-day-routes-on-fulfillment.md) |
+| Rename a route of a scenario | [Rename a Route in a Simulation](operationsandroutemanagement/rename-a-route-in-a-simulation.md) |
+| Find the IDs of my teams and vehicles | [Show Team and Vehicle Identifiers](resource-and-vehicle-management/show-team-and-vehicle-identifiers.md) |
+| Set opening hours and recurring schedules | [Edit Opening Windows](resource-and-vehicle-management/edit-opening-windows.md) |
+| Choose which header tabs my users see | [Configure the Header Tab Order and Visibility](importanddatasetup/configure-the-header-tab-order-and-visibility.md) |
 | See what's new in TourSolver | [Winter Release 2027](latest-updates/winter-release-2027.md) |
 | Understand why visits aren't planned | [Diagnose Unplanned Visits and Inconsistent Routes](operationsandroutemanagement/diagnose-unplanned-visits-and-inconsistent-routes.md) and [Why are no visits planned after the optimization?](faq/why-are-no-visits-planned-after-the-optimization.md) |
 | Send routes to my drivers' phones | [Share a Tour with the Mobile App](operationsandroutemanagement/operationsandroutemanagement-shareatourwiththemobileapp.md) |

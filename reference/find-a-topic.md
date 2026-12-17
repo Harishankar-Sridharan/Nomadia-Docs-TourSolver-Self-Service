@@ -30,6 +30,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | [Change a delivery](../simulation/simulation-deliveries-change-delivery.md) | Simulation | This page explains how to edit the information of a delivery in a simulation. |
 | [Choose what the map shows](../simulation/simulation-map-objects-visibility.md) | Simulation | This page explains how to use Objects visibility to choose the objects, the map style and the overlays of the Map panel. |
 | [Color the deliveries](../simulation/simulation-deliveries-coloring.md) | Simulation | This page explains how to use Coloring to apply color rules to the deliveries. |
+| [Configure the Header Tab Order and Visibility](../importanddatasetup/configure-the-header-tab-order-and-visibility.md) | Import and Data setup | Set the order of the header tabs and hide the tabs that your users don't need, in a table with inline editing. |
 | [Configure the optimization settings](../simulation/simulation-optimization-settings.md) | Simulation | This page explains how to use the Optimization settings window to define the parameters that an optimization uses. |
 | [Configure Variable Speeds](../resource-and-vehicle-management/configure-variable-speeds.md) | Resource and Vehicle Management | Make the travel times of your routes more realistic by applying different speeds according to the time of day, for example slower speeds during rush hours or in city traffic jams. |
 | [Create a Depot](../importanddatasetup/importanddatasetup-createadepot.md) | Import and Data setup | Create, import, and export the depots (warehouses, service centers, or hubs) that you use for scheduling and resource allocation. |
@@ -54,6 +55,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
+| [Edit Opening Windows](../resource-and-vehicle-management/edit-opening-windows.md) | Resource and Vehicle Management | Set the opening hours, shift windows and recurring schedules of vehicles, resources and depots in one editor. |
 | [Edit Routes Manually: Reorder, Lock, and Undo](../operationsandroutemanagement/edit-routes-manually-reorder-lock-and-undo.md) | Operations and Route Management | Change your routes after the optimization: reorder or lock a route, undo a manual change, assign a visit by hand, and assign a visit to a resource that has no route yet. |
 | [Edit Vehicles from a Simulation](../operationsandroutemanagement/edit-vehicles-from-a-simulation.md) | Operations and Route Management | Change the time windows, capacities, skills and breaks of a vehicle inside a simulation, reoptimize, and push the changes that work to the permanent settings. |
 | [End of Visit](../customer-communication/end-of-visit.md) | Customer Communication | Send your customer an email with a PDF proof of delivery (PoD) once the delivery is completed. |
@@ -99,6 +101,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
+| [Identify Multi-Day Routes on Fulfillment](../operationsandroutemanagement/identify-multi-day-routes-on-fulfillment.md) | Operations and Route Management | See which day segment of a cross-day route you are viewing on the Fulfillment page, with a D1, D2 or D3 badge and the status of each day. |
 | [Import and Data setup](../importanddatasetup/README.md) | Import and Data setup | Use the pages in this section to set up your depots and users and to import your deliveries into TourSolver. |
 | [Import of Deliveries](../importanddatasetup/importanddatasetup-importofdeliveries.md) | Import and Data setup | Upload a list of addresses and customer information, match your spreadsheet columns to the TourSolver fields, review the geocoding results on the map, and start optimizing your routes. |
 
@@ -150,6 +153,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
 | [Rename a Quantity of a Vehicle](../resource-and-vehicle-management/rename-a-quantity-of-a-vehicle.md) | Resource and Vehicle Management | Personalize the names of the vehicle quantities, so that your terminology is clear and consistent. |
+| [Rename a Route in a Simulation](../operationsandroutemanagement/rename-a-route-in-a-simulation.md) | Operations and Route Management | Give a route of a what-if scenario a meaningful name directly in the simulation. |
 | [Reorder routes](../simulation/simulation-routes-reorder.md) | Simulation | This page explains how to change the order of the stops on the selected routes. |
 | [Resource and Vehicle Management](../resource-and-vehicle-management/README.md) | Resource and Vehicle Management | Use the pages in this section to create and manage the resources and the vehicles that deliver your routes. |
 | [Reverse routes](../simulation/simulation-routes-reverse.md) | Simulation | This page explains how to reverse the order of the stops on the selected routes. |
@@ -159,6 +163,7 @@ Every topic of this guide is listed in alphabetical order, with the section it b
 | Topic | Section | What it helps you do |
 | ----- | ------- | -------------------- |
 | [Share a Tour with the Mobile App](../operationsandroutemanagement/operationsandroutemanagement-shareatourwiththemobileapp.md) | Operations and Route Management | Export a planned route to the mobile application of your field team, so that mobile users receive a notification with the shared tour and its deliveries. |
+| [Show Team and Vehicle Identifiers](../resource-and-vehicle-management/show-team-and-vehicle-identifiers.md) | Resource and Vehicle Management | Find the internal ID of each team and vehicle in the interface and in the exports, for API integrations and external systems. |
 | [Signup Process](../first-steps/gettingstarted-signupprocess.md) | Getting-Started | Create your TourSolver account: verify your email, set your profile, complete the onboarding page, and log in for the first time. |
 | [Simulation](../simulation/simulation.md) | Simulation | The Simulation module shows the result of a route optimization so that you can review and adjust the routes before your deliverers use them. |
 | [Start Routes from a Forward Depot](../operationsandroutemanagement/start-routes-from-a-forward-depot.md) | Operations and Route Management | Create a forward depot near the delivery area and start the routes of your resources from it. |
